@@ -1,4 +1,4 @@
-# Configure single-office LAN with inter-VLAN routing
+# Configure LAN with inter-VLAN routing
 
 ## Project Overview
 This project demontrates the set up of office network with Router-on-a-Stick topology and configuring inter-VLAN routing and basic services. The design is built in Cisco Packet Tracer with 2911 router, 2960 switch, servers and end devices placed in different VLANs. 
